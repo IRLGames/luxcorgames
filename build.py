@@ -9,9 +9,8 @@ ITCH = "https://lux-cor-games.itch.io/"   # (owner 2026-11-13: the studio's itch
 # a notice band under the menu on every page (owner 2026-11-20: "put a notice on the website about there being a sale on itch.io for
 # neon noon and nn:dmh"). SALE = "" takes it off.
 # (owner 2026-11-29: "the website's itch.io sale banner needs to include Steel Chariot" - its Early Access launch)
-SALE = ('Black Friday sale on itch.io: <a href="https://lux-cor-games.itch.io/brimstone-and-buckshot-steel-chariot" rel="noopener">Steel Chariot</a> (Early Access), '
-        '<a href="https://lux-cor-games.itch.io/neon-noon" rel="noopener">Neon Noon</a> and '
-        '<a href="https://lux-cor-games.itch.io/neon-noon-dead-mans-hand" rel="noopener">Neon Noon: Dead Man\'s Hand</a> are on sale now.')
+# (owner 2026-12-17: "archive them" - this site is retired; the company site is now https://luxcorpro.github.io/)
+SALE = 'Lux Cor Games has moved: <a href="https://luxcorpro.github.io/">luxcorpro.github.io</a>'
 X_URL, X_HANDLE = "https://x.com/LuxCorMedia", "@LuxCorMedia"   # (owner 2026-11-10: "the New X.com is @LuxCorMedia"; was @IRLGamesNow)
 YT_URL = "https://www.youtube.com/@LuxCorGames"   # (owner 2026-11-10: "youtube is @LuxCorGames"; was @IRLGamesNow)
 # tips (owner 2026-11-09: Ko-fi + Stripe, two ways so losing one isn't fatal). Empty = that button isn't shown; swap a link here only
@@ -34,7 +33,7 @@ SITE = "https://irlgames.github.io/luxcorgames/"   # (the Lux Cor Games site, ow
 # Lux Cor under the same names, and Discord / X keep the old picture per image URL): bump OG_V whenever a share image changes
 OG_V = "20261129b"
 
-SALE_KEYS = ("bb", "nn", "dmh") if SALE else ()   # (owner 2026-11-21: "Its not on the Store page" - the sale on the Store page itself and the games' buy boxes)
+SALE_KEYS = ()   # (retired 2026-12-17: no sale on this archived site)   # (owner 2026-11-21: "Its not on the Store page" - the sale on the Store page itself and the games' buy boxes)
 SALE_TAG = '<span style="display:inline-block;background:#941D16;color:#fff;font-weight:700;font-size:.8em;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border:1px solid #BE9B58;border-radius:3px">On sale on itch.io</span>'
 SALE_BAND = (f'<div class="sale" role="note" style="background:#941D16;color:#fff;text-align:center;padding:9px 16px;font-weight:600;'
              f'letter-spacing:.02em;border-bottom:1px solid #BE9B58">{SALE}</div>\n'
